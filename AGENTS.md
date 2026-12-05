@@ -39,6 +39,12 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 - `npm run build` / `npm start` — production build / serve
 - No tests, formatter, or CI exist — verification is lint → tsc → build.
   Don't invent a test runner.
+- Docker (`output: "standalone"` in `next.config.ts`): build with
+  `docker build -t my-profile-website .`, run with
+  `docker run --rm -p 3000:3000 my-profile-website`. The runner image
+  executes `.next/standalone/server.js` as non-root `nextjs` on
+  `$PORT` (default 3000); `public/` + `.next/static` are copied in —
+  `.dockerignore` excludes `node_modules`, `.next`, and `.env*`.
 
 ## Next.js 16 quirks — read the bundled docs first
 
