@@ -11,7 +11,7 @@ services:
       PORT: "3000"
       HOSTNAME: "0.0.0.0"
     ports:
-      - "3612:3000"
+      - "127.0.0.1:3612:3000"
     networks:
       - internal_net
 
