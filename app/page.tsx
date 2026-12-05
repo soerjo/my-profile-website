@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import {
   ArrowUpRight,
   Download,
@@ -230,10 +231,17 @@ export default function Home() {
             href="#home"
             className="flex items-center gap-2 font-semibold tracking-tight"
           >
-            <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-sm text-primary-foreground shadow-sm">
-              SH
+            <Image
+              src="/logo.png"
+              alt=""
+              width={32}
+              height={32}
+              className="size-8 rounded-lg object-contain"
+            />
+            <span aria-hidden="true" className="hidden sm:inline">
+              Suryo Hastomo
             </span>
-            <span className="hidden sm:inline">Suryo Hastomo</span>
+            <span className="sr-only">Suryo Hastomo</span>
           </a>
 
           <nav className="hidden items-center gap-6 text-sm text-muted-foreground md:flex">

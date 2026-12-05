@@ -52,7 +52,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
     meta: {
       title: "Suryo Hastomo | Software Engineer",
       description:
-        "Portfolio of Suryo Hastomo — Software Engineer (Backend Engineer) building scalable, high-availability systems for healthcare, fintech, GIS, and IoT with TypeScript, .NET, Java, and Go.",
+        "Portfolio of Suryo Hastomo — Software Engineer building scalable, high-availability systems for healthcare, fintech, GIS, and IoT.",
     },
     nav: {
       about: "About",
@@ -66,7 +66,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
       badge: "Open to Remote / Relocation",
       greetingLead: "Hello, I'm",
       intro:
-        "A Backend Engineer building scalable, high-availability systems across healthcare, fintech, GIS, and IoT — focused on API design, system architecture, microservices, and database optimization with TypeScript, .NET, Java, and Go.",
+        "A Software Engineer building scalable, high-availability systems across healthcare, fintech, GIS, and IoT — focused on API design, system architecture, microservices, and database optimization.",
       viewCv: "View CV",
       downloadCv: "Download CV",
       emailMe: "Email Me",
@@ -78,7 +78,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
     about: {
       eyebrow: "About Me",
       heading: "Building scalable, reliable, and maintainable systems.",
-      p1: "I am a Backend Engineer with experience building scalable, high-availability systems across healthcare, fintech, GIS, and IoT industries. My core expertise covers API design, system architecture, microservices, and database optimization using TypeScript, .NET, Java, and Go.",
+      p1: "I am a Software Engineer with experience building scalable, high-availability systems across healthcare, fintech, GIS, and IoT industries. My core expertise covers API design, system architecture, microservices, and database optimization.",
       p2: "I am used to working in remote environments and am a strong advocate for code quality through unit & integration testing — from architecture design and backend implementation to making sure every feature delivers real value to users.",
     },
     experiences: [
@@ -125,7 +125,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
       eyebrow: "Skills",
       heading: "Technologies I use every day.",
       intro:
-        "Backend-first: languages, frameworks, infrastructure, to testing — the technology I use daily to build scalable and reliable systems.",
+        "From languages and frameworks to infrastructure and testing — the technology I use daily to build scalable and reliable systems.",
       groups: [
         "Languages",
         "Frameworks",
@@ -192,7 +192,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
     meta: {
       title: "Suryo Hastomo | Software Engineer",
       description:
-        "Profil profesional Suryo Hastomo — Software Engineer (Backend Engineer) yang membangun sistem scalable dan high-availability untuk healthcare, fintech, GIS, dan IoT dengan TypeScript, .NET, Java, dan Go.",
+        "Profil profesional Suryo Hastomo — Software Engineer yang membangun sistem scalable dan high-availability untuk healthcare, fintech, GIS, dan IoT.",
     },
     nav: {
       about: "Tentang",
@@ -206,7 +206,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
       badge: "Terbuka untuk Remote / Relocation",
       greetingLead: "Halo, saya",
       intro:
-        "Backend Engineer yang membangun sistem scalable dan high-availability di healthcare, fintech, GIS, dan IoT — dengan fokus pada API design, system architecture, microservices, dan database optimization menggunakan TypeScript, .NET, Java, dan Go.",
+        "Software Engineer yang membangun sistem scalable dan high-availability di healthcare, fintech, GIS, dan IoT — dengan fokus pada API design, system architecture, microservices, dan database optimization.",
       viewCv: "Lihat CV",
       downloadCv: "Download CV",
       emailMe: "Email Saya",
@@ -218,7 +218,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
     about: {
       eyebrow: "Tentang Saya",
       heading: "Membangun sistem yang scalable, andal, dan mudah dirawat.",
-      p1: "Saya seorang Backend Engineer dengan pengalaman membangun sistem scalable dan high-availability di industri healthcare, fintech, GIS, dan IoT. Keahlian utama saya meliputi API design, system architecture, microservices, dan database optimization menggunakan TypeScript, .NET, Java, dan Go.",
+      p1: "Saya seorang Software Engineer dengan pengalaman membangun sistem scalable dan high-availability di industri healthcare, fintech, GIS, dan IoT. Keahlian utama saya meliputi API design, system architecture, microservices, dan database optimization.",
       p2: "Saya terbiasa bekerja dalam lingkungan remote dan sangat mengadvokasi kualitas kode melalui unit & integration testing — dari perancangan arsitektur, implementasi backend, sampai memastikan setiap fitur memberi nilai nyata bagi pengguna.",
     },
     experiences: [
@@ -265,7 +265,7 @@ export const dictionaries: Record<Lang, Dictionary> = {
       eyebrow: "Keahlian",
       heading: "Teknologi yang biasa saya gunakan.",
       intro:
-        "Backend-first: bahasa, framework, infrastruktur, sampai testing — teknologi yang saya pakai sehari-hari untuk membangun sistem yang scalable dan andal.",
+        "Dari bahasa, framework, infrastruktur, sampai testing — teknologi yang saya pakai sehari-hari untuk membangun sistem yang scalable dan andal.",
       groups: [
         "Bahasa",
         "Framework",

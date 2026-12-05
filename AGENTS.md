@@ -106,6 +106,21 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
   pattern as theme) persists `localStorage("lang")`, syncs
   `<html lang>`, title, and meta description; header pill is
   `components/language-toggle.tsx`. Add new strings to both locales.
+- SEO/meta: central `config/site.ts` (site URL from
+  `NEXT_PUBLIC_SITE_URL`, fallback
+  `https://soerjo.github.io/my-profile-website`) feeds the layout
+  metadata (OpenGraph/Twitter/icons/canonical/robots/Google
+  verification via `NEXT_PUBLIC_GOOGLE_VERIFICATION`), plus
+  `app/manifest.ts`, `app/robots.ts`, and `app/sitemap.ts` (single
+  route `/`). `app/favicon.ico`, `public/icon-192.png`,
+  `public/icon-512.png`, `public/icon-maskable-512.png`, and
+  `public/apple-touch-icon.png` are generated from the site logo
+  `public/logo.png` (also rendered in the header); `public/og-image.jpg`
+  (1200×630) uses `public/profile.jpg`. Rerun
+  `python3 scripts/generate-seo-assets.py` after changing either.
+  Don't copy the reference repo's
+  (`soerjo/my-web-portofolia`) broken `site.webmanifest` URL or its
+  placeholder sitemap domain.
 - Portfolio content mirrors the owner's CV (2-page PDF formerly in
   Downloads, now published at `public/cv-suryo-hastomo.pdf`). Real
   contacts live in `EMAIL`/`GITHUB_URL`/`LINKEDIN_URL` constants at the
